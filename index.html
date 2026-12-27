@@ -26,9 +26,30 @@
     }
 
     main {
+      position: relative;
       width: 100%;
       height: 100vh;
       height: 100dvh;
+    }
+
+    h1 {
+      position: absolute;
+      z-index: 1;
+      top: max(1rem, env(safe-area-inset-top));
+      left: 50%;
+      width: calc(100% - 2rem);
+      margin: 0;
+      transform: translateX(-50%);
+      color: #f8f2ff;
+      font-family: "Palatino Linotype", "Book Antiqua", Georgia, serif;
+      font-size: clamp(1.5rem, 5vw, 2.8rem);
+      font-weight: 400;
+      font-style: italic;
+      letter-spacing: 0.02em;
+      line-height: 1.15;
+      text-align: center;
+      text-shadow: 0 2px 14px #000, 0 0 18px #bdb1ff8a;
+      pointer-events: none;
     }
 
     video {
@@ -43,6 +64,7 @@
 </head>
 <body>
   <main>
+    <h1>For My Wife Rayray</h1>
     <video autoplay muted loop playsinline preload="auto" aria-label="Opal tulips">
       <source src="./opal_tulips.mp4" type="video/mp4">
     </video>
