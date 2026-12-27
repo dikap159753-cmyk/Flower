@@ -53,7 +53,6 @@ EDGE_LIGHT = 1.12
 DARKEST_LETTER = 0.035
 FONT_NAMES = "consolas,jetbrainsmono,couriernew,dejavusansmono,menlo,monospace"
 HUD_SIZE, HUD_MARGIN = 26, 56
-USERNAME = "diamondart.dev"
 HUD_COLOR = (225, 225, 230)
 HUD_DIM = (118, 116, 130)
 
@@ -808,8 +807,7 @@ class Painter:
     def _draw_hud(self, bloom: float, opal: float, letters: int) -> None:
         font, margin = self.hud_font, round(HUD_MARGIN * self.k)
         line = round(font.get_linesize() * 1.25)
-        lines = ((USERNAME, HUD_COLOR),
-                 (f"bloom {bloom:4.0%}   opal {opal:4.0%}", HUD_DIM),
+        lines = ((f"bloom {bloom:4.0%}   opal {opal:4.0%}", HUD_DIM),
                  (f"letters {letters:,}", HUD_DIM))
         top = self.size[1] - margin - line * len(lines)
         for i, (text, color) in enumerate(lines):
